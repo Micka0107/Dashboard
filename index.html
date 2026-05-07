@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard User</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cloudflare.com">
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <nav class="sidebar">
+            <div class="profile">
+                <div class="avatar"><i class="fas fa-user"></i></div>
+                <h3>JOHN DON</h3>
+                <p>johndon@company.com</p>
+            </div>
+            <ul class="nav-links">
+                <li class="active"><i class="fas fa-home"></i> home</li>
+                <li><i class="fas fa-file"></i> file</li>
+                <li><i class="fas fa-envelope"></i> messages</li>
+                <li><i class="fas fa-bell"></i> notification</li>
+                <li><i class="fas fa-location-dot"></i> location</li>
+                <li><i class="fas fa-chart-pie"></i> graph</li>
+            </ul>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header>
+                <h2>Dashboard User</h2>
+                <i class="fas fa-bars menu-icon"></i>
+            </header>
+
+            <section class="stats-cards">
+                <div class="card dark">
+                    <div class="card-icon"><i class="fas fa-dollar-sign"></i></div>
+                    <p>Earning</p>
+                    <h3>$ 628</h3>
+                </div>
+                <div class="card">
+                    <div class="card-icon orange"><i class="fas fa-share-nodes"></i></div>
+                    <p>Share</p>
+                    <h3>2434</h3>
+                </div>
+                <div class="card">
+                    <div class="card-icon yellow"><i class="fas fa-thumbs-up"></i></div>
+                    <p>Likes</p>
+                    <h3>1259</h3>
+                </div>
+                <div class="card">
+                    <div class="card-icon star"><i class="fas fa-star"></i></div>
+                    <p>Rating</p>
+                    <h3>8,5</h3>
+                </div>
+            </section>
+
+            <section class="middle-row">
+                <div class="chart-container main-chart">
+                    <canvas id="barChart"></canvas>
+                </div>
+                <div class="side-panel">
+                    <div class="circular-progress">
+                        <canvas id="doughnutChart"></canvas>
+                    </div>
+                    <ul class="info-list">
+                        <li>Lorem ipsum</li>
+                        <li>Lorem ipsum</li>
+                        <li>Lorem ipsum</li>
+                    </ul>
+                    <button class="btn-check">Check Now</button>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Chart.js Library -->
+    <script src="https://jsdelivr.net"></script>
+    <script src="script.js"></script>
+</body>
+</html>
